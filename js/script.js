@@ -7,8 +7,8 @@ if (typeof MAP_DATABASE === 'undefined') {
   alert('Error: Map data failed to load. Please refresh the page.');
 }
 
-const APP_VERSION = "v1.1.1";
-const GAME_VERSION = "UPDATE 21";
+const APP_VERSION = "v1.1.2";
+const GAME_VERSION = "UPDATE 22";
 
 const versionMap = {
   'appVersion': APP_VERSION,

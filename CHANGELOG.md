@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.2] - 2026-12-14
+
+### Added
+- Lake Balaton map, released with Update 22.
+- All 15 strongpoints for Lake Balaton.
+- Default garrisons for both Offensive layouts on Lake Balaton.
+- Lake Balaton overview map and thumbnail.
+
+### Changed
+- Updated game version compatibility to Hell Let Loose Update 22.
+- Game version link now points to the Update 22 changelog.
+
 ## [1.1.1] - 2026-11-13
 
 ### Added

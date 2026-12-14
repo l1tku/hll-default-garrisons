@@ -867,7 +867,40 @@ UTA: {
     teams: { t1: "SOVIET UNION", t2: "GERMANY" },
     widthMeters: 2000,
     heightMeters: 2000,
-    strongpoints: [],
-    released: false
+    garrisonSort: "x",
+    strongpoints: [
+
+       // --- ALLIED DEFAULT GARRISONS ---
+      { label: "Default Garrison 1", id: "RUS_G_OFF_1", gameX: -24765.0, gameY: 46563.0, radius: 500, team: "rus", type: "garrison_default" },
+      { label: "Default Garrison 2", id: "RUS_G_OFF_2", gameX: -837.0, gameY: 40445.0, radius: 500, team: "rus", type: "garrison_default" },
+      { label: "Default Garrison 3", id: "RUS_G_OFF_3", gameX: 42710.0, gameY: 45508.0, radius: 500, team: "rus", type: "garrison_default" },
+
+      // --- AXIS DEFAULT GARRISONS ---
+      { label: "Default Garrison 1", id: "GER_G_OFF_1", gameX: -40116.0, gameY: -46183.0, radius: 500, team: "ger", type: "garrison_default" },
+      { label: "Default Garrison 2", id: "GER_G_OFF_2", gameX: 5709.489, gameY: -45904.746, radius: 500, team: "ger", type: "garrison_default" },
+      { label: "Default Garrison 3", id: "GER_G_OFF_3", gameX: 27758.014, gameY: -44422.484, radius: 500, team: "ger", type: "garrison_default" },
+
+      // --- ALLIES SECTORS ---
+      { label: "GUMIRADLI STRAND", id: "B10", gameX: -27450.0, gameY: -34000.0, radius: 5000.0, team: "us", type: "strongpoint" },
+      { label: "FORTIFIED TREE LINE", id: "B11", gameX: 2000.0, gameY: -35000.0, radius: 7000.0, team: "us", type: "strongpoint" },
+      { label: "ARANY TANYA", id: "B12", gameX: 40000.0, gameY: -37000.0, radius: 6000.0, team: "us", type: "strongpoint" },
+      { label: "BALATON DOCKS", id: "B13", gameX: -37650.0, gameY: -68500.0, radius: 7000.0, team: "us", type: "strongpoint" },
+      { label: "BALATONALIGA", id: "B14", gameX: -1500.0, gameY: -71000.0, radius: 7000.0, team: "us", type: "strongpoint" },
+      { label: "3RD UKRAINIAN FRONT HEADQUARTERS", id: "B15", gameX: 42000.0, gameY: -69500.0, radius: 8000.0, team: "us", type: "strongpoint" },
+
+      // --- NEUTRAL SECTORS ---
+      { label: "LAKE BALATON", id: "B7", gameX: -32250.0, gameY: 2000.0, radius: 6000.0, team: "neu", type: "strongpoint" },
+      { label: "THE INGRESS", id: "B8", gameX: 0.0, gameY: 2000.0, radius: 8000.0, team: "neu", type: "strongpoint" },
+      { label: "ANTI TANK ZONE", id: "B9", gameX: 42000.0, gameY: 2000.0, radius: 7000.0, team: "neu", type: "strongpoint" },
+
+      // --- AXIS SECTORS ---
+      { label: "COMMAND POST", id: "B1", gameX: -40500.0, gameY: 69500.0, radius: 7000.0, team: "ger", type: "strongpoint" },
+      { label: "BALATONAKARATTYA", id: "B2", gameX: 1000.0, gameY: 70000.0, radius: 8000.0, team: "ger", type: "strongpoint" },
+      { label: "STAGING GROUND", id: "B3", gameX: 42500.0, gameY: 70500.0, radius: 6000.0, team: "ger", type: "strongpoint" },
+      { label: "LAKESIDE HOMESTEAD", id: "B4", gameX: -32520.0, gameY: 41000.0, radius: 8000.0, team: "ger", type: "strongpoint" },
+      { label: "EMBEDDED TANKS", id: "B5", gameX: 500.0, gameY: 41000.0, radius: 6000.0, team: "ger", type: "strongpoint" },
+      { label: "SARVIZ CANAL CROSSING", id: "B6", gameX: 43500.0, gameY: 41500.0, radius: 8000.0, team: "ger", type: "strongpoint" }
+    ],
+    released: true
   },
 };

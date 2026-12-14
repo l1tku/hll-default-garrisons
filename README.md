@@ -1,5 +1,5 @@
 # HLL Interactive Map for Default Garrisons
-**v1.1.1 — Updated for Hell Let Loose Update 21**
+**v1.1.2 — Updated for Hell Let Loose Update 22**
 
 A lightweight intel tool for **Hell Let Loose** offensive matches. It ships with an interactive garrison map that highlights every defender default spawn point on offensive maps so squad leads can plan their opening moves without guesswork.
 
@@ -53,6 +53,7 @@ No installation required. Open [HLL Default Garrisons](https://l1tku.github.io/h
 * Juno Beach
 * Kharkov
 * Kursk
+* Lake Balaton
 * Mortain
 * Omaha Beach
 * Purple Heart Lane
