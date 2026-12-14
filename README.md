@@ -90,6 +90,22 @@ The source code (HTML, CSS, JavaScript) of this project is licensed under the **
 
 Only the last 5 releases are shown here — the full history lives in [CHANGELOG.md](CHANGELOG.md).
 
+### [1.1.2] - 2026-12-14
+
+#### Added
+- Lake Balaton map, released with Update 22.
+- All 15 strongpoints for Lake Balaton.
+- Default garrisons for both Offensive layouts on Lake Balaton.
+- Lake Balaton overview map and thumbnail.
+- NEW badge on the Lake Balaton map card.
+
+#### Changed
+- Updated game version compatibility to Hell Let Loose Update 22.
+- Game version link now points to the Update 22 changelog.
+
+#### Fixed
+- Map image no longer flashes oversized during loading.
+
 ### [1.1.1] - 2026-11-13
 
 #### Added
@@ -121,9 +137,4 @@ Only the last 5 releases are shown here — the full history lives in [CHANGELOG
 #### Added
 - SEO meta description, Open Graph, Twitter Card, and Schema.org WebSite metadata.
 - High-resolution 192×192 and 512×512 icon definitions.
-- Carentan preview thumbnail.
 
-### [1.0.7] - 2026-06-14
-
-#### Added
-- Ko-fi support button.

@@ -113,8 +113,11 @@ body {
   top: 0; 
   left: 0;
   transition: opacity 0.4s ease-in-out;
-  
-  
+  visibility: hidden;
+}
+
+body.app-ready .map-stage {
+  visibility: visible;
 }
 
 /* ==========================================
@@ -341,6 +344,18 @@ body {
   shape-rendering: geometricPrecision;
   
   overflow: hidden !important;
+}
+
+.label-layer,
+.grid-layer,
+.markers-layer {
+  visibility: hidden;
+}
+
+body.app-ready .label-layer,
+body.app-ready .grid-layer,
+body.app-ready .markers-layer {
+  visibility: visible;
 }
 
 .marker {

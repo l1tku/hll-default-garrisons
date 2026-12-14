@@ -15,6 +15,9 @@ All notable changes to this project will be documented in this file.
 - Updated game version compatibility to Hell Let Loose Update 22.
 - Game version link now points to the Update 22 changelog.
 
+### Fixed
+- Map image no longer flashes oversized during loading.
+
 ## [1.1.1] - 2026-11-13
 
 ### Added
@@ -46,7 +49,6 @@ All notable changes to this project will be documented in this file.
 ### Added
 - SEO meta description, Open Graph, Twitter Card, and Schema.org WebSite metadata.
 - High-resolution 192×192 and 512×512 icon definitions.
-- Carentan preview thumbnail.
 
 ## [1.0.7] - 2026-06-14
 

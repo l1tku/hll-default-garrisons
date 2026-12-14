@@ -1289,6 +1289,8 @@ function switchMap(mapKey) {
 
     showLoading();
 
+    document.body.classList.remove("app-ready");
+
     const config = MAP_DATABASE[mapKey];
 
     imgElement.onload = null;
@@ -1302,6 +1304,8 @@ function switchMap(mapKey) {
 
         renderMarkers();
         render();
+
+        document.body.classList.add("app-ready");
 
         if (mapStage) {
             mapStage.style.opacity = "1";
@@ -2125,6 +2129,7 @@ const onInitLoadWithRetry = function() {
 
     initMap(); 
     render();
+    document.body.classList.add("app-ready");
     hideLoading();
 };
 
