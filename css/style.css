@@ -1381,6 +1381,24 @@ select.btn-map-select option {
     pointer-events: none;
 }
 
+.map-card-new {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 2;
+    padding: 3px 8px;
+    border-radius: 2px;
+    background: #ffc107;
+    color: #111;
+    font-family: 'GothamSS', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+    pointer-events: none;
+}
+
 
 .map-card-name {
   position: absolute; bottom: 0; left: 0; right: 0;

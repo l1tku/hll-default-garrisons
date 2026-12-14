@@ -901,6 +901,7 @@ UTA: {
       { label: "EMBEDDED TANKS", id: "B5", gameX: 500.0, gameY: 41000.0, radius: 6000.0, team: "ger", type: "strongpoint" },
       { label: "SARVIZ CANAL CROSSING", id: "B6", gameX: 43500.0, gameY: 41500.0, radius: 8000.0, team: "ger", type: "strongpoint" }
     ],
-    released: true
+    released: true,
+    isNew: true
   },
 };

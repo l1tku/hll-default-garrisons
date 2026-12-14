@@ -9,6 +9,7 @@ All notable changes to this project will be documented in this file.
 - All 15 strongpoints for Lake Balaton.
 - Default garrisons for both Offensive layouts on Lake Balaton.
 - Lake Balaton overview map and thumbnail.
+- NEW badge on the Lake Balaton map card.
 
 ### Changed
 - Updated game version compatibility to Hell Let Loose Update 22.
