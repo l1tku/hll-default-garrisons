@@ -4,9 +4,16 @@
 Interactive map showing every default garrison spawn on Hell Let Loose Offensive maps.
 
 ## Features
-- **Interactive map:** pan, zoom and inspect high-resolution tactical maps.
-- **Default garrisons:** exact spawn positions for every Offensive map layout, grid references (e.g. A1-5) and auto-zoom.
-- **Map tools:** toggle strongpoints, sector grid, 15m/50m radius rings and the faction filter, plus a distance ruler and map search.
+- **Interactive map:** Pan, zoom and inspect high-resolution tactical maps.
+- **Default garrisons:** Exact positions for every Offensive map layout, grid references (e.g. A1-5) and auto-zoom.
+- **Faction filter:** Show all factions, US or Germany.
+- **Distance ruler:** Dynamic scale bar to estimate distances in meters.
+- **Map search:** Search bar in the map selector to jump to a map.
+
+## Extras
+<p><img src="images/readme/strongpoints.svg" alt="" width="20" height="20"> <strong>Strongpoints:</strong> Toggle strongpoint markers on or off.</p>
+<p><img src="images/readme/sector-grid.svg" alt="" width="20" height="20"> <strong>Sector grid:</strong> Toggle the map coordinate grid on or off.</p>
+<p><img src="images/readme/radius-rings.svg" alt="" width="20" height="20"> <strong>Radius rings:</strong> Toggle the 15m and 50m proximity rings on or off.</p>
 
 ## Installation & Local Usage
 - **Live:** open [HLL Default Garrisons](https://l1tku.github.io/hll-default-garrisons/) in any browser — no installation needed.
