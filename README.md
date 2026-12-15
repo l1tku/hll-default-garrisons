@@ -11,8 +11,8 @@ Interactive map showing every default garrison spawn on Hell Let Loose Offensive
 - **Map search:** Search bar in the map selector to jump to a map.
 
 ## Extras
-<p><img src="images/readme/strongpoints.svg" alt="" width="20" height="20"> <strong>Strongpoints:</strong> Toggle strongpoint markers on or off.</p>
-<p><img src="images/readme/sector-grid.svg" alt="" width="20" height="20"> <strong>Sector grid:</strong> Toggle the map coordinate grid on or off.</p>
+<p><img src="images/readme/strongpoints.svg" alt="" width="20" height="20"> <strong>Strongpoints:</strong> Toggle strongpoints on or off.</p>
+<p><img src="images/readme/sector-grid.svg" alt="" width="20" height="20"> <strong>Sector grid:</strong> Toggle the map grid on or off.</p>
 <p><img src="images/readme/radius-rings.svg" alt="" width="20" height="20"> <strong>Radius rings:</strong> Toggle the 15m and 50m proximity rings on or off.</p>
 
 ## Installation & Local Usage
